@@ -317,6 +317,11 @@ html {
     margin-right: auto;
 }
 
+.rulebook-download {
+    text-align: center;
+    margin: -1.5rem 0 3rem;
+}
+
 .legend-section {
     background: var(--bg-light);
 }
